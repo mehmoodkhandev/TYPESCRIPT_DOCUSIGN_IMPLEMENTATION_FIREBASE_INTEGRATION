@@ -1,3 +1,4 @@
+
 # Node dependencies
 node_modules/
 
@@ -14,3 +15,5 @@ build/
 
 # OS files
 .DS_Store
+
+*.key
