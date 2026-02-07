@@ -1,0 +1,29 @@
+{
+  "name": "docusign_practice",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/index.ts"
+  },
+  "devDependencies": {
+    "@types/docusign-esign": "^5.19.9",
+    "@types/express": "^5.0.6",
+    "@types/express-session": "^1.18.2",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "docusign-esign": "^8.5.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "firebase-admin": "^13.6.0",
+    "uuid": "^13.0.0"
+  }
+}
